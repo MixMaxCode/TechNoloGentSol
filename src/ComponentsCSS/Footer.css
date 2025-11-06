@@ -1,0 +1,76 @@
+.footer{
+    background-image: linear-gradient(to left, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("../../public//Images/footer.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    height: auto;
+    padding-block: 50px;
+}
+.footer .logo img{
+    height: 80px;
+}
+.footer .logo p {
+    text-align: justify;
+    margin-top: 10px;
+    color: white;
+}
+
+.footer .logo h2 {
+    color: white;
+    font-size: larger;
+}
+
+/* Company section */
+.footer .info h1 {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+}
+
+.footer .info a {
+    display: flex;
+    text-decoration: none;
+    line-height: 40px;
+    color: white;
+    transition: 0.5s ease-in-out;
+}
+.footer .info a:hover {
+    color: rgb(0, 119, 189);
+    font-weight: bolder;
+}
+/*IT Services */
+
+.footer .Services h1 {
+    font-size: large;
+    color: white;
+    font-weight: bold;
+}
+
+.footer .Services a {
+    display: flex;
+    text-decoration: none;
+    line-height: 40px;
+    color: white;
+    transition:  0.5s ease-in-out;
+}
+
+.footer .Services a:hover {
+    color: rgb(0, 119, 189);
+    font-weight: bolder;
+}
+
+/* Contact Info */
+
+.footer .Contact-info h1 {
+    font-size: large;
+    color: white;
+    font-weight: bold;
+}
+
+.footer .Contact-info a {
+    display: flex;
+    text-decoration: none;
+    line-height: 40px;
+    color: white;
+    margin-left: 5px;
+}

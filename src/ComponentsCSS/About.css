@@ -1,0 +1,250 @@
+/* About Headline */
+.about {
+  /* background-color: #1C4268; */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../public/Images/bg3.png");
+  color: white;
+  text-align: center;
+  align-items: center;
+  background-attachment: fixed;
+  padding-block: 50px;
+}
+
+.about h1 {
+  font-weight: bold;
+  font-size: 50px;
+}
+
+.about p {
+  font-weight: bold;
+  font-size: 20px;
+  color: grey;
+}
+
+/* About Our Company */
+.about-company .img img {
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  transition: 0.5s ease-in-out;
+}
+
+.about-company .img img:hover {
+  transform: scale(1.03);
+}
+
+.about-company h1 {
+  color: rgb(0, 119, 189);
+  font-weight: bold;
+  font-size: 40px;
+  padding-block: 30px;
+}
+
+.about-company p {
+  font-size: 18px;
+  text-align: justify;
+  font-weight: 500;
+}
+
+.about-company a {
+  padding: 10px 26px;
+  border: 2px solid rgb(0, 119, 189);
+  border-radius: 6px;
+  border-radius: 0px 20px 0px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: rgb(0, 119, 189);
+  font-weight: 700;
+  font-size: 18px;
+  transition: 0.3s ease-in-out;
+}
+
+.about-company a:hover {
+  background-color: rgb(0, 119, 189);
+  color: white;
+}
+
+/* About Us */
+
+.about-page .about-img img {
+  width: 100%;
+  transition: 0.4s ease-in-out;
+}
+
+.about-page .about-img img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.about-page .about-content h1 {
+  font-size: 36px;
+  font-weight: bolder;
+  text-transform: uppercase;
+}
+
+.about-page .about-content h1 span {
+  font-family: "Permanent Marker", cursive;
+  color: rgb(0, 119, 189);
+}
+
+.about-page .about-content p {
+  font-size: medium;
+}
+
+.about-page .about-content h6 {
+  margin-bottom: 15px;
+  margin-top: 10px;
+}
+
+.about-page .about-content .p-b {
+  border-radius: 20px;
+  height: 15px;
+}
+
+.about-page .about-content .p-b .line {
+  border-radius: 20px;
+  background: rgb(0, 119, 189);
+  color: white;
+  font-weight: bolder;
+}
+
+/* Discuss Your Projects */
+
+.discuss {
+  background-color: rgb(0, 119, 189);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.discuss .content p {
+  border-radius: 10px;
+  align-items: center;
+  text-align: center;
+  max-width: 800px;
+  font-size: 18px;
+}
+
+.discuss h1 {
+  font-weight: bold;
+  font-size: 55px;
+}
+
+.discuss a {
+  padding: 12px 30px;
+  background-color: white;
+  border-radius: 0px 20px 0px 20px;
+  text-align: center;
+  text-decoration: none;
+  color: rgb(0, 119, 189);
+  font-weight: 700;
+  border: 2px solid rgb(0, 119, 189);
+  font-size: 18px;
+  transition: 0.3s ease-in-out;
+}
+
+.discuss a:hover {
+  color: white;
+  border: 2px solid white;
+  background: none;
+}
+
+@media (max-width: 768px) {
+  .discuss h1 {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 769px) {
+  .discuss h1 {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 992px) {
+  .discuss h1 {
+    font-size: 48px;
+  }
+}
+
+/* Visison and Mission and Strategies */
+
+.vision h1 {
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 50px;
+  color: rgb(0, 119, 189);
+  text-align: center;
+}
+
+/* Vision card */
+.vision-card {
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0px 5px 15px rgba(17, 10, 10, 0.842);
+  transition: 0.5s ease-in-out;
+}
+
+.vision-description {
+  text-align: justify;
+  font-size: 18px;
+}
+
+.vision-card ul li {
+  font-size: 18px;
+}
+
+.vision-card:hover {
+  background-color: rgb(0, 119, 189);
+  box-shadow: 0px 5px 15px rgba(0, 119, 189, 1);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Mission card */
+.mission-card {
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0px 5px 15px rgba(17, 10, 10, 0.842);
+  transition: 0.5s ease-in-out;
+}
+
+.mission-description {
+  text-align: justify;
+  font-size: 18px;
+}
+
+.mission-card ul li {
+  font-size: 18px;
+}
+
+.mission-card:hover {
+  background-color: rgb(0, 119, 189);
+  box-shadow: 0px 5px 15px rgba(0, 119, 189, 1);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Strategies card */
+.strategies-card {
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0px 5px 15px rgba(17, 10, 10, 0.842);
+  transition: 0.5s ease-in-out;
+}
+
+.strategies-card ul li {
+  font-size: 18px;
+}
+
+.strategies-description {
+  text-align: justify;
+  font-size: 18px;
+}
+
+.strategies-card:hover {
+  background-color: rgb(0, 119, 189);
+  box-shadow: 0px 5px 15px rgba(0, 119, 189, 1);
+  color: white;
+  transform: scale(1.05);
+}

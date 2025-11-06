@@ -1,0 +1,48 @@
+
+/* FAQ section */
+/* Left side image Section of FAQ */
+.faq h1 {
+    font-weight: bolder;
+    font-size: 50px;
+    color: rgb(0, 119, 189);
+}
+
+@media (max-width: 768px) {
+    .faq h1 {
+      font-size: 24px;
+    }
+  }
+
+  @media (min-width: 769px) {
+    .faq h1 {
+      font-size: 36px;
+    }
+  }
+
+  @media (min-width: 992px) {
+    .faq h1 {
+      font-size: 50px;
+    }
+  }
+
+.faq-img img {
+    width: 100%;
+    height: auto;
+    transition: 0.4s ease-in-out;
+}
+.faq-img img:hover{
+    transform: scale(1.07);
+    cursor: pointer;
+}
+/* Right side Faq Content */
+.accordion-button {
+    --bs-accordion-active-bg: rgb(108, 99, 255);
+    --bs-accordion-btn-focus-box-shadow: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 550;
+    font-size: 20px;
+}
+.accordion-body{
+    line-height: 2;
+    font-size: 18px;
+}

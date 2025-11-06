@@ -1,0 +1,131 @@
+/* Services Headline */
+.team {
+    /* background-color: #1C4268; */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../../public/Images/bg3.png");
+    color: white;
+    text-align: center;
+    align-items: center;
+    background-attachment: fixed;
+    padding-block: 50px;
+}
+
+.team h1 {
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.team p {
+    font-weight: bold;
+    font-size: 20px;
+    color: grey;
+}
+/* What Saying our CEO  */
+
+.ceo h1{
+    color: rgb(0, 119, 189);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 50px;
+}
+
+ .ceo-img img{
+    width: 50%;
+    border-radius: 20px;
+    filter: grayscale();
+    transition: 0.5s ease-in-out;
+}
+.ceo-img img:hover{
+    filter: grayscale(0);
+    transform: scale(1.1);
+}
+.ceo-img p a img{
+  width: 10%;
+}
+/* Messgae from CEO */
+.ceo-msg h1{
+    color: rgb(0, 119, 189);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 45px;
+}
+.ceo-msg p{
+    font-size: 17px;
+    line-height: 1.35;
+    text-align: justify;
+}
+.ceo-msg p span{
+    color: rgb(0, 119, 189);
+    font-weight: bold;
+    font-size: 20px;
+}
+hr{
+    border: 2px solid rgb(0, 119, 189);
+}
+/* Team Members Data */
+  .team-members {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+  }
+.team-members h1{
+    font-weight: bold;
+    text-transform: uppercase;
+    color: rgb(0, 119, 189);
+    font-size: 45px;
+}
+
+   .team1 .card1 {
+    position: relative;
+    max-width: 300px;
+    height: 215px;
+    background-color: #fff;
+    margin: 40px 10px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    transition: 0.3s ease-in-out;
+    border-radius: 15px;
+  }
+
+   .team1 .card1:hover {
+    height: 320px;
+  }
+
+   .team1 .card1 .image {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    top: -40%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+  }
+   .team1 .card1 .image img {
+    max-width: 100%;
+    border-radius: 15px;
+  }
+   .team1 .card1 .content {
+    position: relative;
+    top: -140px;
+    text-align: center;
+    visibility: hidden;
+    opacity: 0;
+    transition: 0.3s ease-in-out;
+  }
+  .team1 .card1 .content h3{
+    color: rgb(0, 119, 189);
+    font-weight: bold;
+    font-size: 25px;
+  }
+  .team1 .card1 .content a img{
+    width: 10%;
+  }
+  .team1 .card1:hover .content {
+    margin-top: 30px;
+    visibility: visible;
+    opacity: 1;
+    transition-delay: 0.2s;
+  }
